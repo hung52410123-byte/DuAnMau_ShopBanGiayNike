@@ -1,17 +1,16 @@
 # Website Shop Bán Giày - Nike Store
 
 **Dự án môn Dự án Mẫu**  
-**Lớp: 5243VIS03**  
+**Lớp: 5243VIS02**  
 **Giảng viên hướng dẫn: Nguyễn Minh Hiến**
 
 ## Giới thiệu
-Website Shop Bán Giày (Nike Store) được xây dựng hoàn toàn bằng **HTML, CSS và JavaScript thuần**.  
+Website Shop Bán Giày (Nike Store) được xây dựng hoàn toàn bằng **HTML và CSS thuần**.  
 Dự án mô phỏng giao diện và chức năng mua sắm của Nike, giúp người dùng xem sản phẩm, tìm kiếm, xem chi tiết, đăng ký, quản lý profile, giỏ hàng và yêu thích.
 
 ## Công nghệ sử dụng
 - HTML5
 - CSS3 (Responsive + Animation)
-- JavaScript thuần
 - Material Icons
 
 ## Thành viên nhóm
@@ -37,4 +36,4 @@ Dự án mô phỏng giao diện và chức năng mua sắm của Nike, giúp ng
 Hoặc dùng **Live Server** trong Visual Studio Code.
 
 ---
-**Dự án được hoàn thành bởi Nhóm 5243VIS03**
+**Dự án được hoàn thành bởi Nhóm 2**
